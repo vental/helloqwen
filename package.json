@@ -1,0 +1,16 @@
+{
+  "name": "helloqwen",
+  "version": "1.0.0",
+  "description": "Simple CLI Hello World app",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "helloqwen": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/hello.test.js"
+  }
+}
