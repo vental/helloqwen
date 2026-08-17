@@ -19,7 +19,6 @@ function runApp() {
     let stdout = "";
     let error = null;
     child.stdout.setEncoding("utf8");
-    child.stderr.setEncoding("utf8");
     child.stdout.on("data", (chunk) => (stdout += chunk));
     child.stderr.on("data", () => {}); // drain stderr so the pipe never blocks
     child.on("error", (err) => {
